@@ -1,0 +1,38 @@
+# Ignore BFG tool
+bfg.jar
+
+# Ignore any .jar file in root (optional)
+*.jar
+
+# Go build output
+/bin/
+/build/
+/dist/
+*.exe
+*.out
+*.test
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Dependency directories (if vendored)
+vendor/
+
+# Editor-specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment/config
+
+./internal/.env
+.env.*
+*.local
+./.env
+# Git-specific
+*.orig
